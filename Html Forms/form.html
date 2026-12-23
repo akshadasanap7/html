@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form tags</title>
+</head>
+<body>
+    <h2>Students Form</h2>
+    <form>
+        Name:
+        <input type="text" name="name"><br><br>
+            Email:
+        <input type="email" name="email"><br><br>
+        Submit:
+        <input type="submit" value="Submit"><br><br>
+    </form>
+    <hr>
+    <h2>Action</h2>
+    <form action="/register ">
+        <input type="text" name="username" placeholder="Karan">
+        <button type ="change validation">Register</button>
+    </form>
+    <hr>
+    <h2>Method</h2>
+    <form action="/search" method="get">
+        <input type="text" name="query" placeholder="Search here">
+        <button type="submit">Search</button>
+    </form>
+<hr>
+<h2>Post Method</h2>
+    <form action="/Register" method="post">
+        <input type="text" name="username" placeholder="Enter username">
+        <button type="submit">Register</button>
+    </form>
+    <hr>
+    <h2>Input Tag</h2>
+    <input type ="text">
+<hr>
+<form>
+    <label>Name:</label>
+    <input type="text" name="name">
+</form>
+<hr>
+ <input type="text" name="username" placeholder="Enter username">
+ <hr>
+ <input type="password" name="password" placeholder="Enter password">
+<hr>
+<input type="email" name="email" placeholder="Input email">
+<hr>
+<input type="number" name="age" placeholder="Input age">
+<input type ="number"
+min="1" max="100" step="1" name="quantity" placeholder="Enter quantity">
+<hr>
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+<hr>
+<input type="checkbox" name="skills" value="Html"> HTML
+<input type="checkbox" name="skills" value="CSS"> CSS   
+<input type="checkbox" name="skills" value="Python"> Python
+<hr>
+<input type="date">
+<br>
+<input type="tel"
+placeholder="Enter phone number">
+<input type="file" name="file">
+<hr>
+
+<input type ="range" name="quantity" min="0" max="100">
+<input type="color" name="color">   
+<input type ="hidden" name="hiddenField" value="101">
+<br>
+<hr>
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+<br>
+</body>
+</html>
